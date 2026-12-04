@@ -1,5 +1,6 @@
 @import "@fontsource-variable/science-gothic";
 @import "tailwindcss";
+@import "lucide-static/font/lucide.css";
 @plugin "daisyui" {
   themes: all;
 }

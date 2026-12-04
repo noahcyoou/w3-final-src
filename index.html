@@ -1,31 +1,27 @@
 <!doctype html>
-<html data-theme="night" lang="en">
+<html data-theme="night" lang="fr">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/logo2.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>w3-final-src</title>
+    <title>page-acceuil</title>
   </head>
   <body>
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <img class="w-15" src="public/logo2.png" alt="">
+          <img class="w-15" src="public/logo2.png" alt="" />
         </div>
 
-   <ul class="menu menu-horizontal flex-nowrap px-1">
-  <li><a href="./index.html" class="menu-active">Accueil</a></li>
-  <li><a href="./jeu.html">Jeu</a></li>
-  <li><a href="./contact.html">Contact</a></li>
-</ul>
+        <ul class="menu menu-horizontal flex-nowrap px-1">
+          <li><a href="./index.html" class="menu-active">Accueil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
 
         <div class="navbar-end">
           <!-- mute-toggle -->
-          <input
-            type="checkbox"
-            value="light"
-            class="toggle theme-controller"
-          />
+          <input type="checkbox" value="light" class="toggle mute-toggle" />
         </div>
         <!-- theme-controller -->
         <label class="swap swap-rotate">
@@ -56,7 +52,67 @@
         </label>
       </div>
     </header>
-    <main></main>
+
+    <main>
+      <!-- section hero -->
+       <section>
+      <div
+        class="hero min-h-screen"
+        style="
+          background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);
+        "
+      >
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-neutral-content text-center">
+          <div class="max-w-md">
+            <h1 class="mb-5 text-5xl font-bold ">Protocole Zéro</h1>
+            <p class="mb-5">
+              Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda
+              excepturi exercitationem quasi. In deleniti eaque aut repudiandae
+              et a id nisi.
+            </p>
+            <button class="btn btn-primary">Jouer<div class="icon-play"></div></button>
+          </div>
+        </div>
+      </div>
+</section>
+      <!-- Section lancement -->
+       <section>
+      <!-- information -->
+        <div class="card bg-primary text-primary-content w-96">
+  <div class="card-body">
+    <h2 class="card-title">Card title!</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+      <button class="btn">Buy Now</button>
+    </div>
+  </div>
+</div>
+
+<!-- plateformes -->
+ <div class="card bg-primary text-primary-content w-96">
+  <div class="card-body">
+    <h2 class="card-title">Card title!</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+      <button class="btn">Buy Now</button>
+    </div>
+  </div>
+</div>
+
+<!-- widget -->
+
+<div class="card bg-primary text-primary-content w-96">
+  <div class="card-body">
+    <h2 class="card-title">Card title!</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+      <button class="btn">Buy Now</button>
+    </div>
+  </div>
+</div>
+</section>
+    </main>
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
     >
