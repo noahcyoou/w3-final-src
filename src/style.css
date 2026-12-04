@@ -1,6 +1,8 @@
 @import "@fontsource-variable/science-gothic";
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: all;
+}
 
 body {
   font-family: "Science Gothic Variable", sans-serif;

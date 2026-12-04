@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html data-theme="night" lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/logo2.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>w3-final-src</title>
   </head>
@@ -10,29 +10,27 @@
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <a class="btn btn-ghost text-xl">daisyUI</a>
+          <img class="w-15" src="public/logo2.png" alt="">
         </div>
 
-        <div class="navbar-center">
-          <ul class="menu menu-horizontal px-1">
-            <li><a href="./index.html">Accueil</a></li>
-            <li><a href="./jeu.html">Jeu</a></li>
-            <li><a href="./contact.html">Contact</a></li>
-          </ul>
-        </div>
+   <ul class="menu menu-horizontal flex-nowrap px-1">
+  <li><a href="./index.html" class="menu-active">Accueil</a></li>
+  <li><a href="./jeu.html">Jeu</a></li>
+  <li><a href="./contact.html">Contact</a></li>
+</ul>
 
         <div class="navbar-end">
           <!-- mute-toggle -->
           <input
             type="checkbox"
-            value="synthwave"
+            value="light"
             class="toggle theme-controller"
           />
         </div>
         <!-- theme-controller -->
         <label class="swap swap-rotate">
           <!-- this hidden checkbox controls the state -->
-          <input type="checkbox" class="theme-controller" value="synthwave" />
+          <input type="checkbox" class="theme-controller" value="light" />
 
           <!-- sun icon -->
           <svg
