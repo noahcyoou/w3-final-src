@@ -10,22 +10,18 @@
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <img class="w-15" src="public/logo2.png" alt="">
+          <img class="w-15" src="public/logo2.png" alt="" />
         </div>
 
-          <ul class="menu menu-horizontal flex-nowrap px-1">
-  <li><a href="./index.html" >Accueil</a></li>
-  <li><a href="./jeu.html" class="menu-active">Jeu</a></li>
-  <li><a href="./contact.html">Contact</a></li>
-</ul>
+        <ul class="menu menu-horizontal flex-nowrap px-1">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html" class="menu-active">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
 
         <div class="navbar-end">
           <!-- mute-toggle -->
-          <input
-            type="checkbox"
-            value="light"
-            class="toggle mute-toggle"
-          />
+          <input type="checkbox" value="light" class="toggle mute-toggle" />
         </div>
         <!-- theme-controller -->
         <label class="swap swap-rotate">
@@ -56,9 +52,34 @@
         </label>
       </div>
     </header>
-    
+
     <main>
-      
+      <!-- hero jeu -->
+      <section class="hero min-h-screen bg-base-200">
+        <div class="hero-content flex-col items-start text-left">
+          <h1 id="titre" class="text-5xl md:text-7xl font-bold">
+            Protocole Zéro
+          </h1>
+          <p id="accroche" class="max-w-xl py-4">
+            Une station scientifique envahie, une seule porte de sortie.
+          </p>
+          <div id="actions" class="flex flex-wrap gap-3">
+            <a
+              href="https://itjustnoah.itch.io/protocole-zro"
+              class="btn btn-primary"
+            >
+              Jouer sur itch.io
+              <div class="icon-play"></div>
+            </a>
+
+            <a
+              href="https://github.com/noahcyoou/Projet-Final"
+              class="btn btn-ghost"
+              >Codes sources sur GitHUb</a
+            >
+          </div>
+        </div>
+      </section>
     </main>
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
