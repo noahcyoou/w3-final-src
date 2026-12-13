@@ -54,6 +54,7 @@
     </header>
 
     <main>
+     
       <!-- hero jeu -->
       <section class="hero min-h-screen bg-base-200">
         <div
@@ -81,15 +82,19 @@
         </div>
       </section>
 
-      <!-- parcour du joueur -->
-      <section>
+      <!-- Section card -->
+      
+      <section class="grid grid-rows-[auto_1fr_auto] min-h-screen">
+        <!--Explication parcour du joueur -->
         <div class="wrap">
           <h2 class="text-xl md:text-xl font-bold">Le parcours du joueur</h2>
           <p class="lead">Quatre étapes pour réussir le jeu consiste de:</p>
-        </div>
-        <!-- touches supplémentaires -->
-        <div></div>
-        <!-- cards -->
+        <div>
+
+        <div class="grid sm:grid-cols-[16rem_1fr]">
+          <!-- touches supplémentaires -->
+          <aside>...</aside>
+          <div> <!-- cards -->
         <div>
           <!-- niv1 -->
           <div class="card card-side bg-base-100 shadow-sm">
@@ -135,19 +140,22 @@
               <div class="card-actions justify-end"></div>
             </div>
           </div>
+        </div></div>
         </div>
       </section>
+
+      
     </main>
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
     >
-      <aside>
+      <div>
         <p>
           Projet étudiant réalisé par Noah-Charles Yoou. Techniques
           d'intégration multimédia, Collège Montmorency. Non affilié aux
           titulaires des droits. Les médias¶
         </p>
-      </aside>
+      </div>
     </footer>
     <script type="module" src="/src/main.js"></script>
   </body>
