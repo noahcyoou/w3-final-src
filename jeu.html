@@ -10,10 +10,10 @@
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <img class="w-15" src="public/logo2.png" alt="" />
+          <img class="w-10 md:w-15" src="public/logo2.png" alt="" />
         </div>
 
-        <ul class="menu menu-horizontal flex-nowrap px-1">
+        <ul class="menu menu-sm md:menu-md menu-horizontal flex-nowrap px-1">
           <li><a href="./index.html">Accueil</a></li>
           <li><a href="./jeu.html" class="menu-active">Jeu</a></li>
           <li><a href="./contact.html">Contact</a></li>
@@ -30,7 +30,7 @@
 
           <!-- sun icon -->
           <svg
-            class="swap-off h-10 w-10 fill-current"
+            class="swap-off h-8 w-8 md:h-10 md:w-10 fill-current"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
           >
@@ -41,7 +41,7 @@
 
           <!-- moon icon -->
           <svg
-            class="swap-on h-10 w-10 fill-current"
+            class="swap-on h-8 w-8 md:h-10 md:w-10 fill-current"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
           >
@@ -54,7 +54,6 @@
     </header>
 
     <main>
-     
       <!-- hero jeu -->
       <section class="hero min-h-screen bg-base-200">
         <div
@@ -76,76 +75,159 @@
             <a
               href="https://github.com/noahcyoou/Projet-Final"
               class="btn btn-ghost"
-              >Codes sources sur GitHUb</a
+              >Codes sources sur GitHub</a
             >
           </div>
         </div>
       </section>
 
       <!-- Section card -->
-      
-      <section class="grid grid-rows-[auto_1fr_auto] min-h-screen">
-        <!--Explication parcour du joueur -->
-        <div class="wrap">
-          <h2 class="text-xl md:text-xl font-bold">Le parcours du joueur</h2>
-          <p class="lead">Quatre étapes pour réussir le jeu consiste de:</p>
-        <div>
+      <section class="py-16 px-4 md:px-16">
+        <!-- Explication parcours du joueur -->
+        <div class="mb-8">
+          <h2 class="text-2xl md:text-4xl font-bold">Le parcours du joueur</h2>
+          <p class="max-w-xl opacity-70 mt-2">
+            Trois étapes pour réussir le jeu :
+          </p>
+        </div>
 
-        <div class="grid sm:grid-cols-[16rem_1fr]">
-          <!-- touches supplémentaires -->
-          <aside>...</aside>
-          <div> <!-- cards -->
-        <div>
-          <!-- niv1 -->
-          <div class="card card-side bg-base-100 shadow-sm">
-            <figure>
-              <img
-                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                alt="Movie"
-              />
-            </figure>
-            <div class="card-body">
-              <h2 class="card-title">New movie is released!</h2>
-              <p>Click the button to watch on Jetflix app.</p>
-              <div class="card-actions justify-end"></div>
+        <div class="grid lg:grid-cols-[16rem_1fr] gap-8">
+          <!-- touches supplémentaires: progression -->
+          <aside class="hidden lg:block">
+            <div class="sticky top-24 flex flex-col items-center gap-3">
+              <div class="h-64 w-2 rounded-full bg-base-300">
+                <div
+                  id="barre-progres"
+                  class="h-full w-full rounded-full bg-primary"
+                ></div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- cards -->
+          <div id="cartes" class="flex flex-col gap-6">
+            <!-- niv1 -->
+            <div class="card md:card-side bg-base-100 shadow-sm">
+              <figure class="md:w-2/5">
+                <img
+                  class="h-full w-full object-cover"
+                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                  alt="Movie"
+                />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">New movie is released!</h2>
+                <p>Click the button to watch on Jetflix app.</p>
+                <div class="card-actions justify-end"></div>
+              </div>
+            </div>
+
+            <!-- niv2 -->
+            <div class="card md:card-side bg-base-100 shadow-sm">
+              <div class="card-body">
+                <h2 class="card-title">New movie is released!</h2>
+                <p>Click the button to watch on Jetflix app.</p>
+                <div class="card-actions justify-end"></div>
+              </div>
+              <figure class="order-first md:order-last md:w-2/5">
+                <img
+                  class="h-full w-full object-cover"
+                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                  alt="Movie"
+                />
+              </figure>
+            </div>
+
+            <!-- niv3 -->
+            <div class="card md:card-side bg-base-100 shadow-sm">
+              <figure class="md:w-2/5">
+                <img
+                  class="h-full w-full object-cover"
+                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                  alt="Movie"
+                />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">New movie is released!</h2>
+                <p>Click the button to watch on Jetflix app.</p>
+                <div class="card-actions justify-end"></div>
+              </div>
             </div>
           </div>
-
-          <!-- niv2 -->
-          <div class="card card-side bg-base-100 shadow-sm">
-            <div class="card-body">
-              <h2 class="card-title">New movie is released!</h2>
-              <p>Click the button to watch on Jetflix app.</p>
-              <div class="card-actions justify-end"></div>
-            </div>
-            <figure>
-              <img
-                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                alt="Movie"
-              />
-            </figure>
-          </div>
-
-          <!-- niv3 -->
-          <div class="card card-side bg-base-100 shadow-sm">
-            <figure>
-              <img
-                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                alt="Movie"
-              />
-            </figure>
-            <div class="card-body">
-              <h2 class="card-title">New movie is released!</h2>
-              <p>Click the button to watch on Jetflix app.</p>
-              <div class="card-actions justify-end"></div>
-            </div>
-          </div>
-        </div></div>
         </div>
       </section>
 
-      
+      <!-- controls -->
+      <section class="py-16 px-4 md:px-16">
+        <!-- Titre de la section -->
+        <div class="mb-8">
+          <h2 class="text-2xl md:text-4xl font-bold">Les contrôles</h2>
+          <p class="max-w-xl opacity-70 mt-2">Les différentes controls:</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Déplacement -->
+          <div class="card bg-base-100 card-md shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Déplacement</h2>
+              <p>
+                A card component has a figure, a body part, and inside body
+                there are title and actions parts
+              </p>
+              <div class="justify-end card-actions">
+                <button class="btn btn-primary">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Viser et tirer -->
+          <div class="card bg-base-100 card-md shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Viser et tirer</h2>
+              <p>
+                A card component has a figure, a body part, and inside body
+                there are title and actions parts
+              </p>
+              <div class="justify-end card-actions">
+                <button class="btn btn-primary">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interagir -->
+          <div class="card bg-base-100 card-md shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Intéragir</h2>
+              <p>
+                A card component has a figure, a body part, and inside body
+                there are title and actions parts
+              </p>
+              <div class="justify-end card-actions">
+                <button class="btn btn-primary">Buy Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pause -->
+          <div class="card bg-base-100 card-md shadow-sm">
+            <div class="card-body">
+              <h2 class="card-title">Pause</h2>
+              <p>
+                A card component has a figure, a body part, and inside body
+                there are title and actions parts
+              </p>
+              <div class="justify-end card-actions">
+                <button class="btn btn-primary">Buy Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- touches supplémentaires: modele 3D -->
+      <section></section>
     </main>
+
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
     >
@@ -153,7 +235,7 @@
         <p>
           Projet étudiant réalisé par Noah-Charles Yoou. Techniques
           d'intégration multimédia, Collège Montmorency. Non affilié aux
-          titulaires des droits. Les médias¶
+          titulaires des droits.
         </p>
       </div>
     </footer>
