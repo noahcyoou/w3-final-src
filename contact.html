@@ -10,22 +10,18 @@
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <img class="w-15" src="public/logo2.png" alt="">
+          <img class="w-15" src="public/logo2.png" alt="" />
         </div>
 
-           <ul class="menu menu-horizontal flex-nowrap px-1">
-  <li><a href="./index.html" >Accueil</a></li>
-  <li><a href="./jeu.html">Jeu</a></li>
-  <li><a href="./contact.html" class="menu-active">Contact</a></li>
-</ul>
+        <ul class="menu menu-horizontal flex-nowrap px-1">
+          <li><a href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./contact.html" class="menu-active">Contact</a></li>
+        </ul>
 
         <div class="navbar-end">
           <!-- mute-toggle -->
-          <input
-            type="checkbox"
-            value="light"
-            class="toggle mute-toggle"
-          />
+          <input type="checkbox" value="light" class="toggle mute-toggle" />
         </div>
         <!-- theme-controller -->
         <label class="swap swap-rotate">
@@ -58,7 +54,45 @@
     </header>
     <main>
       <!-- formulaire -->
-      <section></section>
+      <section>
+        <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+          <label class="floating-label">
+            <span>Courriel</span>
+            <input
+              type="email"
+              name="courriel"
+              placeholder="Courriel"
+              class="input w-full"
+              required
+            />
+          </label>
+
+          <label class="floating-label">
+            <span>Sujet</span>
+            <input
+              type="text"
+              name="sujet"
+              placeholder="Sujet"
+              class="input w-full"
+              required
+            />
+          </label>
+
+          <label class="floating-label">
+            <span>Message</span>
+            <textarea
+              name="message"
+              placeholder="Message"
+              class="textarea w-full"
+              required
+            ></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+
+          <div id="retour-envoi" role="alert"></div>
+        </form>
+      </section>
     </main>
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
