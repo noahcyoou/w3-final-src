@@ -4,6 +4,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 export function gsapAnimations() {
+  //barre de progression
+
   if (document.querySelector("#barre-progres")) {
     gsap.fromTo(
       "#barre-progres",
@@ -20,5 +22,22 @@ export function gsapAnimations() {
         },
       },
     );
+  }
+
+  //modele 3D
+  const vitrine = document.querySelector("#vitrine");
+
+  if (vitrine) {
+    const camera = { theta: 0 };
+
+    gsap.to(camera, {
+      theta: 360,
+      duration: 6,
+      ease: "none",
+      repeat: -1,
+      onUpdate: () => {
+        vitrine.cameraOrbit = `${camera.theta}deg 75deg 105%`;
+      },
+    });
   }
 }
