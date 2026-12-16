@@ -56,54 +56,58 @@
     <main>
       <!-- formulaire -->
       <section class="min-h-[70vh] py-16 px-4 md:px-16">
-        <!-- Titre de la page -->
-        <div class="mb-8">
-          <h1 class="text-2xl md:text-4xl font-bold">Contact</h1>
-          <p class="max-w-xl opacity-70 mt-2">
-            Une question, un bogue ou une idée à propos de Protocole Zéro ?
-            Envoyez-nous un message, la réponse arrivera par courriel.
-          </p>
+        <div>
+          <!-- Titre de la page -->
+          <div class="mb-8">
+            <h1 class="text-2xl md:text-4xl font-bold">Contact</h1>
+            <p class="max-w-xl opacity-70 mt-2">
+              Une question, un bogue ou une idée à propos de Protocole Zéro ?
+              Envoyez-nous un message, la réponse arrivera par courriel.
+            </p>
+          </div>
+
+          <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+            <label class="floating-label">
+              <span>Courriel</span>
+              <input
+                type="email"
+                name="courriel"
+                placeholder="Courriel"
+                class="input w-full"
+                autocomplete="email"
+                required
+              />
+            </label>
+
+            <label class="floating-label">
+              <span>Sujet</span>
+              <input
+                type="text"
+                name="sujet"
+                placeholder="Sujet"
+                class="input w-full"
+                required
+              />
+            </label>
+
+            <label class="floating-label">
+              <span>Message</span>
+              <textarea
+                name="message"
+                placeholder="Message"
+                class="textarea w-full h-40"
+                required
+              ></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary">
+              <span class="loading loading-spinner hidden"></span>
+              Envoyer
+            </button>
+          </form>
         </div>
 
-        <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
-          <label class="floating-label">
-            <span>Courriel</span>
-            <input
-              type="email"
-              name="courriel"
-              placeholder="Courriel"
-              class="input w-full"
-              autocomplete="email"
-              required
-            />
-          </label>
-
-          <label class="floating-label">
-            <span>Sujet</span>
-            <input
-              type="text"
-              name="sujet"
-              placeholder="Sujet"
-              class="input w-full"
-              required
-            />
-          </label>
-
-          <label class="floating-label">
-            <span>Message</span>
-            <textarea
-              name="message"
-              placeholder="Message"
-              class="textarea w-full h-40"
-              required
-            ></textarea>
-          </label>
-
-          <button type="submit" class="btn btn-primary">
-            <span class="loading loading-spinner hidden"></span>
-            Envoyer
-          </button>
-        </form>
+        <div></div>
       </section>
     </main>
 
