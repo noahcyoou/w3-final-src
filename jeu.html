@@ -97,12 +97,62 @@
 
         <div class="grid lg:grid-cols-[16rem_1fr] gap-8">
           <!-- touches supplémentaires: progression -->
-          <aside class="hidden lg:flex justify-center">
-            <div class="h-full w-2 rounded-full bg-base-300">
-              <div
-                id="barre-progres"
-                class="h-full w-full rounded-full bg-primary"
-              ></div>
+          <aside class="hidden lg:block">
+            <div class="sticky top-24 mx-auto h-[70vh] w-fit">
+              <!-- svg inline (not an <img>) so GSAP can reach the <path> -->
+              <svg
+                class="h-full w-auto overflow-visible"
+                viewBox="0 0 40 400"
+                aria-hidden="true"
+              >
+                <!-- rail (static) -->
+                <path
+                  d="M20 20 V380"
+                  class="text-base-300"
+                  stroke="currentColor"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <!-- trace: drawn by DrawSVG and followed by MotionPath -->
+                <path
+                  id="trace-progres"
+                  d="M20 20 V380"
+                  class="text-primary"
+                  stroke="currentColor"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                  fill="none"
+                  style="visibility: hidden"
+                />
+
+                <!-- fusée: inside the same svg -->
+                <g id="fusee" class="text-primary">
+                  <g transform="scale(1.5)" fill="currentColor">
+                    <!-- placeholder: replace with the path(s) of your allsvgicons rocket -->
+                    <path
+                      id="corps-fusee"
+                      d="M12 2c3 2.5 4.5 6 4.5 9.5V16l2 2.5V21l-3-1.5h-7L6 21v-2.5l2-2.5v-4.5C8 8 9 4.5 12 2Zm0 6a1.75 1.75 0 1 0 0 3.5A1.75 1.75 0 0 0 12 8Z"
+                    />
+
+                    <!-- flamme (shape A) -->
+                    <path
+                      id="flamme"
+                      d="M10 21 L12 25 L14 21 Z"
+                      class="text-warning"
+                    />
+
+                    <!-- flamme (shape B): in defs, MorphSVG only needs its code -->
+                    <defs>
+                      <path
+                        id="flamme-grande"
+                        d="M9.5 21 L12 29 L14.5 21 Z"
+                        style="visibility: hidden"
+                      />
+                    </defs>
+                  </g>
+                </g>
+              </svg>
             </div>
           </aside>
 
@@ -195,31 +245,31 @@
                 Déplacement
                 <div class="icon-keyboard"></div>
               </h2>
-              <!-- btn touches -->
+              <!-- touches -->
               <div
                 class="grid grid-cols-4 gap-2 justify-items-stretch items-stretch"
               >
                 <!-- w -->
                 <div>
-                  <button class="btn btn-square btn-primary">W</button>
+                  <kbd class="kbd kbd-lg">W</kbd>
                 </div>
                 <!-- a -->
                 <div>
-                  <button class="btn btn-square btn-primary">A</button>
+                  <kbd class="kbd kbd-lg">A</kbd>
                 </div>
                 <!-- s -->
                 <div>
-                  <button class="btn btn-square btn-primary">S</button>
+                  <kbd class="kbd kbd-lg">S</kbd>
                 </div>
                 <!-- d -->
                 <div>
-                  <button class="btn btn-square btn-primary">D</button>
+                  <kbd class="kbd kbd-lg">D</kbd>
                 </div>
               </div>
               <!-- shift -->
               <p class="font-bold">+</p>
               <div>
-                <button class="btn btn-primary">SHIFT</button>
+                <kbd class="kbd kbd-lg">SHIFT</kbd>
               </div>
             </div>
           </div>
@@ -233,24 +283,23 @@
                 Tirer/Viser
                 <div class="icon-crosshair"></div>
               </h2>
-              <!-- btn touches -->
+              <!-- touches -->
               <div
                 class="flex w-full flex-1 flex-row justify-center items-center gap-4"
               >
-                <!-- right click -->
-
-                <button class="btn btn-square btn-primary">
+                <!-- clic -->
+                <kbd class="kbd kbd-lg">
                   <div class="icon-mouse-left"></div>
-                </button>
+                </kbd>
 
                 <!-- + -->
                 <div>
                   <p class="font-bold">+</p>
                 </div>
                 <!-- souris -->
-                <button class="btn btn-square btn-primary">
+                <kbd class="kbd kbd-lg">
                   <div class="icon-mouse"></div>
-                </button>
+                </kbd>
               </div>
             </div>
           </div>
@@ -264,14 +313,12 @@
                 Intéragir
                 <div class="icon-hand"></div>
               </h2>
-              <!-- btn touches -->
+              <!-- touches -->
               <div
                 class="flex w-full flex-1 flex-row justify-center items-center gap-4"
               >
                 <!-- E -->
-                <button class="btn btn-square btn-primary">
-                  <p>E</p>
-                </button>
+                <kbd class="kbd kbd-lg">E</kbd>
               </div>
             </div>
           </div>
@@ -285,14 +332,12 @@
                 Pause
                 <div class="icon-pause"></div>
               </h2>
-              <!-- btn touches -->
+              <!-- touches -->
               <div
                 class="flex w-full flex-1 flex-row justify-center items-center gap-4"
               >
-                <!-- E -->
-                <button class="btn btn-square btn-primary">
-                  <p>ESC</p>
-                </button>
+                <!-- ESC -->
+                <kbd class="kbd kbd-lg">ESC</kbd>
               </div>
             </div>
           </div>
