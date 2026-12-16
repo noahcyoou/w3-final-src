@@ -4,16 +4,16 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/logo2.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>page-contact</title>
+    <title>Contact | Protocole Zéro</title>
   </head>
   <body>
     <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
-          <img class="w-15" src="public/logo2.png" alt="" />
+          <img class="w-10 md:w-15" src="public/logo2.png" alt="" />
         </div>
 
-        <ul class="menu menu-horizontal flex-nowrap px-1">
+        <ul class="menu menu-sm md:menu-md menu-horizontal flex-nowrap px-1">
           <li><a href="./index.html">Accueil</a></li>
           <li><a href="./jeu.html">Jeu</a></li>
           <li><a href="./contact.html" class="menu-active">Contact</a></li>
@@ -30,7 +30,7 @@
 
           <!-- sun icon -->
           <svg
-            class="swap-off h-10 w-10 fill-current"
+            class="swap-off h-8 w-8 md:h-10 md:w-10 fill-current"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
           >
@@ -41,7 +41,7 @@
 
           <!-- moon icon -->
           <svg
-            class="swap-on h-10 w-10 fill-current"
+            class="swap-on h-8 w-8 md:h-10 md:w-10 fill-current"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
           >
@@ -52,9 +52,19 @@
         </label>
       </div>
     </header>
+
     <main>
       <!-- formulaire -->
-      <section>
+      <section class="min-h-[70vh] py-16 px-4 md:px-16">
+        <!-- Titre de la page -->
+        <div class="mb-8">
+          <h1 class="text-2xl md:text-4xl font-bold">Contact</h1>
+          <p class="max-w-xl opacity-70 mt-2">
+            Une question, un bogue ou une idée à propos de Protocole Zéro ?
+            Envoyez-nous un message, la réponse arrivera par courriel.
+          </p>
+        </div>
+
         <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
           <label class="floating-label">
             <span>Courriel</span>
@@ -63,6 +73,7 @@
               name="courriel"
               placeholder="Courriel"
               class="input w-full"
+              autocomplete="email"
               required
             />
           </label>
@@ -83,27 +94,29 @@
             <textarea
               name="message"
               placeholder="Message"
-              class="textarea w-full"
+              class="textarea w-full h-40"
               required
             ></textarea>
           </label>
 
-          <button type="submit" class="btn btn-primary">Envoyer</button>
-
-          <div id="retour-envoi" role="alert"></div>
+          <button type="submit" class="btn btn-primary">
+            <span class="loading loading-spinner hidden"></span>
+            Envoyer
+          </button>
         </form>
       </section>
     </main>
+
     <footer
       class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
     >
-      <aside>
+      <div>
         <p>
           Projet étudiant réalisé par Noah-Charles Yoou. Techniques
           d'intégration multimédia, Collège Montmorency. Non affilié aux
-          titulaires des droits. Les médias¶
+          titulaires des droits.
         </p>
-      </aside>
+      </div>
     </footer>
     <script type="module" src="/src/main.js"></script>
   </body>
