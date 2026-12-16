@@ -3,12 +3,14 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin";
 import { MotionPathPlugin } from "gsap/MotionPathPlugin";
 import { MorphSVGPlugin } from "gsap/MorphSVGPlugin";
+import { SplitText } from "gsap/SplitText";
 
 gsap.registerPlugin(
   ScrollTrigger,
   DrawSVGPlugin,
   MotionPathPlugin,
   MorphSVGPlugin,
+  SplitText,
 );
 
 export function gsapAnimations() {
@@ -93,4 +95,37 @@ export function gsapAnimations() {
     .from("#card-information", { y: 50, opacity: 0, duration: 1, ease: "none" })
     .from("#card-plateformes", { y: 50, opacity: 0, duration: 1, ease: "none" })
     .from("#card-widget", { y: 50, opacity: 0, duration: 1, ease: "none" });
+
+  // texte de Dave
+  if (document.querySelector("#section-dave")) {
+    const titre = SplitText.create("#section-dave h2", { type: "chars" });
+    const texte = SplitText.create("#texte-dave", { type: "words" });
+
+    const tlDave = gsap.timeline({
+      scrollTrigger: {
+        trigger: "#section-dave",
+        start: "top 80%", // starts when the section enters the screen
+        end: "top 30%", // finishes when it is near the top
+        scrub: 1, // follows the scroll, forward and backward
+        markers: true, // à retirer à la fin
+      },
+    });
+
+    tlDave
+      .from(titre.chars, {
+        x: 150,
+        opacity: 0,
+        duration: 0.7,
+        ease: "power4",
+        stagger: 0.04,
+      })
+      .from(texte.words, {
+        y: -100,
+        opacity: 0,
+        rotation: "random(-80, 80)",
+        duration: 0.7,
+        ease: "back",
+        stagger: 0.05,
+      });
+  }
 }

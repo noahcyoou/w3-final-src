@@ -20,10 +20,45 @@
         </ul>
 
         <div class="navbar-end gap-3">
-          <button class="btn btn-square p-6">
-            <!-- mute-toggle -->
-            <input type="checkbox" value="light" class="toggle mute-toggle" />
-          </button>
+         <label class="btn btn-square p-6 swap" aria-label="Couper ou activer le son">
+  <input type="checkbox" class="mute-toggle" />
+
+  <!-- Avec volume -->
+  <svg
+    class="swap-off h-8 w-8 md:h-10 md:w-10"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+    />
+    <path d="M16 9a5 5 0 0 1 0 6" />
+    <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+  </svg>
+
+  <!-- Sans volume -->
+  <svg
+    class="swap-on h-8 w-8 md:h-10 md:w-10"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  >
+    <path
+      d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+    />
+    <line x1="22" x2="16" y1="9" y2="15" />
+    <line x1="16" x2="22" y1="9" y2="15" />
+  </svg>
+</label>
           <!-- theme-controller -->
           <button class="btn btn-square p-6">
             <label class="swap swap-rotate">
@@ -156,75 +191,80 @@
             </div>
           </aside>
 
-          <!-- cards -->
-          <div id="cartes" class="flex flex-col gap-6">
-            <!-- niv1 -->
-            <div
-              class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
-            >
-              <figure class="md:w-2/5">
-                <img
-                  class="h-full w-full object-cover"
-                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                  alt="Movie"
-                />
-              </figure>
-              <div class="card-body">
-                <h2 class="card-title font-bold text-4xl">Niveau 1</h2>
-                <p class="text-lg">
-                  Un Niveau de type top view/2.5D ou ton obejctif sera de passer
-                  a traver la foule d'ennemis pour retrouver les différentes
-                  clées.
-                </p>
-                <div class="card-actions justify-end"></div>
-              </div>
-            </div>
+       <!-- cards -->
+<div id="cartes" class="flex flex-col gap-6">
+  <!-- niv1 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <figure class="md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+        alt="Movie"
+      />
+    </figure>
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 1
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un Niveau de type top view/2.5D ou ton obejctif sera de passer
+        a traver la foule d'ennemis pour retrouver les différentes
+        clées.
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+  </div>
 
-            <!-- niv2 -->
-            <div
-              class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
-            >
-              <div class="card-body">
-                <h2 class="card-title font-bold text-4xl">Niveau 2</h2>
-                <p class="text-lg">
-                  Un niveau de type sideview/compltement 2D ou l'objectif sera
-                  de naviguer a travers les platformes et encore une fois
-                  retrouver les clées pour avancer.
-                </p>
-                <div class="card-actions justify-end"></div>
-              </div>
-              <figure class="order-first md:order-last md:w-2/5">
-                <img
-                  class="h-full w-full object-cover"
-                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                  alt="Movie"
-                />
-              </figure>
-            </div>
+  <!-- niv2 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 2
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un niveau de type sideview/compltement 2D ou l'objectif sera
+        de naviguer a travers les platformes et encore une fois
+        retrouver les clées pour avancer.
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+    <figure class="order-first md:order-last md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+        alt="Movie"
+      />
+    </figure>
+  </div>
 
-            <!-- niv3 -->
-            <div
-              class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
-            >
-              <figure class="md:w-2/5">
-                <img
-                  class="h-full w-full object-cover"
-                  src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
-                  alt="Movie"
-                />
-              </figure>
-              <div class="card-body">
-                <h2 class="card-title font-bold text-4xl">Niveau 3</h2>
-                <p class="text-lg">
-                  Un niveau de type premiere personne ou l'objectif sera
-                  d'éliminier les grands et petits ennemis dans ton chemin pour
-                  avancer de pièce en pièce puis trouver la sortie final
-                </p>
-                <div class="card-actions justify-end"></div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <!-- niv3 -->
+  <div
+    class="card md:card-side bg-base-100 shadow-2xl rounded-3xl border-2 border-solid border-primary"
+  >
+    <figure class="md:w-2/5">
+      <img
+        class="h-full w-full object-cover"
+        src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+        alt="Movie"
+      />
+    </figure>
+    <div class="card-body p-4 sm:p-6 lg:p-8">
+      <h2 class="card-title font-bold text-2xl sm:text-3xl lg:text-4xl">
+        Niveau 3
+      </h2>
+      <p class="text-sm sm:text-base lg:text-lg">
+        Un niveau de type premiere personne ou l'objectif sera
+        d'éliminier les grands et petits ennemis dans ton chemin pour
+        avancer de pièce en pièce puis trouver la sortie final
+      </p>
+      <div class="card-actions justify-end"></div>
+    </div>
+  </div>
+</div>
       </section>
 
       <!-- controls -->
@@ -346,11 +386,12 @@
 
       <!-- touches supplémentaires: modele 3D -->
       <section
+        id="section-dave"
         class="grid w-full grid-cols-2 gap-6 justify-items-stretch items-stretch p-8"
       >
         <div class="flex w-full flex-col justify-center items-start gap-4">
           <h2 class="text-2xl md:text-4xl font-bold">Dave le récuperateur</h2>
-          <p>
+          <p id="texte-dave">
             Dave est un récupérateur de matériaux rare a qui se promène dans
             l’espace. Il se promène de planete a planete pour trouver des
             ressource et les vendre pour survivre. Lors de son expédition la
