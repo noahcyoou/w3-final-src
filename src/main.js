@@ -6,10 +6,9 @@ import "@google/model-viewer";
 
 gsapAnimations();
 
+// thème
 const interrupteur = document.querySelector(".theme-controller");
 
-// Au chargement, on vérifie le contenu du localStorage
-// et on coche le theme controller selon la condition
 if (localStorage.getItem("theme") === "dark") {
   interrupteur.checked = true;
 }
@@ -22,3 +21,69 @@ interrupteur.addEventListener("change", () => {
     localStorage.setItem("theme", "light");
   }
 });
+
+// Audio
+const interrupteurSon = document.querySelector(".mute-toggle");
+const media = document.querySelector("#musique");
+
+if (media) {
+  media.volume = 0.5;
+
+  if (localStorage.getItem("son") === "muet") {
+    media.muted = true;
+  }
+
+  document.addEventListener(
+    "click",
+    () => {
+      const position = localStorage.getItem("position-musique");
+      if (position !== null) {
+        media.currentTime = Number(position);
+      }
+      media.play();
+    },
+    { once: true },
+  );
+
+  media.addEventListener("timeupdate", () => {
+    localStorage.setItem("position-musique", media.currentTime);
+  });
+}
+
+// bouton mute
+if (interrupteurSon) {
+  if (localStorage.getItem("son") === "muet") {
+    interrupteurSon.checked = true;
+  }
+
+  interrupteurSon.addEventListener("change", () => {
+    if (interrupteurSon.checked) {
+      localStorage.setItem("son", "muet");
+      if (media) {
+        media.muted = true;
+      }
+    } else {
+      localStorage.setItem("son", "actif");
+      if (media) {
+        media.muted = false;
+      }
+    }
+  });
+}
+
+// effet sonore sur le bouton de thème et le bouton mute
+const effet = document.querySelector("#effet-sonore");
+
+if (effet) {
+  effet.volume = 0.7;
+
+  [interrupteur, interrupteurSon].forEach((bouton) => {
+    if (bouton) {
+      bouton.addEventListener("change", () => {
+        effet.muted = localStorage.getItem("son") === "muet";
+        effet.currentTime = 0;
+        effet.play();
+      });
+    }
+  });
+}

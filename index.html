@@ -93,15 +93,21 @@
     </header>
 
     <main>
+      <!-- trame sonore -->
+  <audio id="musique" src="./src/assets/audios/trame_sonore.mp3" loop></audio>
+  <audio id="effet-sonore" src="./src/assets/audios/effet_sonore.mp3"></audio>
       <!-- section hero -->
       <section>
-        <div
-          class="hero min-h-screen"
-          style="
-            background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);
-          "
-        >
-          <div class="hero-overlay"></div>
+    <div class="hero relative isolate min-h-screen overflow-hidden">
+      <video
+        id="capture_ecran"
+        src="./src/assets/video/capture_ecran.mp4"
+        class="absolute inset-0 -z-10 h-full w-full object-cover"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
           <div class="hero-content text-neutral-content text-center">
             <div class="max-w-md">
               <h1 class="mb-5 text-5xl font-bold">Protocole Zéro</h1>
