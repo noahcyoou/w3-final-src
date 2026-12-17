@@ -27,7 +27,6 @@ export function gsapAnimations() {
             start: "top center",
             end: "bottom center",
             scrub: 1,
-            markers: true, // à retirer à la fin
           },
         });
 
@@ -87,7 +86,6 @@ export function gsapAnimations() {
       start: "top 100%",
       end: "clamp(bottom 70%)",
       scrub: true,
-      markers: true,
     },
   });
 
@@ -107,7 +105,6 @@ export function gsapAnimations() {
         start: "top 80%", // starts when the section enters the screen
         end: "top 30%", // finishes when it is near the top
         scrub: 1, // follows the scroll, forward and backward
-        markers: true, // à retirer à la fin
       },
     });
 
